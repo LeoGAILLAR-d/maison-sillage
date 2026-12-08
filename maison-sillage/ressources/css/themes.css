@@ -1,0 +1,52 @@
+
+.theme-maison,.theme-classique{--fond:#f7f2ea;--motif:none;--texte:#2a2420;--accent:#9a7a3c;--carte:rgba(255,255,255,.7);
+  --bordure:#e2d8c8;--police-titre:Georgia,"Times New Roman",serif;--police-texte:system-ui,"Segoe UI",sans-serif;
+}
+
+.theme-cuir-de-minuit{--fond:#16110d;--texte:#eadcc6;--accent:#c9a45c;--sur-accent:#16110d;--carte:rgba(255,255,255,.04);
+  --bordure:#4a3a28;--police-titre:Didot,"Bodoni MT",Georgia,serif;--police-texte:Georgia,serif;--espacement-titre:.08em;
+  --motif:radial-gradient(ellipse at 20% 10%,rgba(201,164,92,.18),transparent 55%),
+  repeating-linear-gradient(45deg,rgba(255,255,255,.015) 0 2px,transparent 2px 6px);
+}
+.theme-cuir-de-minuit h1{text-transform:uppercase}
+
+.theme-figue-nue{--fond:#f1eee2;--texte:#2f3b26;--accent:#5f7d3e;--carte:rgba(255,255,255,.65);--bordure:#cfd6bd;
+  --police-titre:"Palatino Linotype",Palatino,Georgia,serif;--police-texte:"Trebuchet MS",sans-serif;--arrondi:22px;
+  --motif:radial-gradient(circle at 90% 15%,rgba(107,58,90,.16) 0 120px,transparent 121px),
+  radial-gradient(circle at 5% 90%,rgba(95,125,62,.18) 0 160px,transparent 161px);
+}
+.theme-figue-nue h1{color:#6b3a5a}
+
+.theme-brume-iris{--fond:#eeeaf3;--texte:#3e3550;--accent:#8571ad;--carte:rgba(255,255,255,.55);--bordure:#d9d1e6;
+  --police-titre:Georgia,serif;--police-texte:Optima,Candara,"Segoe UI",sans-serif;--arrondi:12px;
+  --motif:radial-gradient(ellipse at 70% 0%,rgba(255,255,255,.95),transparent 60%),
+  linear-gradient(180deg,#f7f5fa,#e6dff0);
+}
+.theme-brume-iris h1,.theme-brume-iris h2{font-style:italic}
+.theme-brume-iris .etage{backdrop-filter:blur(4px)}
+
+.theme-sel-mediterranee{--fond:#f4f8fb;--texte:#0d3b5c;--accent:#1f6fa8;--carte:rgba(255,255,255,.8);--bordure:#bcd6e8;
+  --police-titre:"Gill Sans","Gill Sans MT",Calibri,sans-serif;--police-texte:"Gill Sans","Gill Sans MT",Calibri,sans-serif;
+  --espacement-titre:.25em;
+  --motif:repeating-radial-gradient(circle at 50% 120%,transparent 0 22px,rgba(31,111,168,.06) 22px 24px);
+}
+.theme-sel-mediterranee h1,.theme-sel-mediterranee h2{text-transform:uppercase}
+
+.theme-encens-fume{--fond:#111113;--texte:#d9d3c9;--accent:#d2622a;--carte:rgba(255,255,255,.05);--bordure:#3a3330;
+  --police-titre:"Courier New",monospace;--police-texte:"Courier New",monospace;--espacement-titre:.15em;
+  --motif:radial-gradient(ellipse at 50% 100%,rgba(210,98,42,.22),transparent 55%),
+  radial-gradient(ellipse at 30% 20%,rgba(120,120,130,.18),transparent 50%);
+}
+.theme-encens-fume h1{text-shadow:0 0 18px rgba(210,98,42,.45)}
+
+.theme-neroli-solaire{--fond:#fff7df;--texte:#4a3410;--accent:#e58c0b;--carte:rgba(255,255,255,.7);--bordure:#f2d9a0;
+  --police-titre:"Book Antiqua",Georgia,serif;--police-texte:Verdana,sans-serif;--arrondi:30px;
+  --motif:radial-gradient(circle at 100% 0%,rgba(255,196,0,.45) 0 140px,rgba(255,196,0,.12) 141px 260px,transparent 261px);
+}
+
+.theme-cuir-de-minuit{--forme-visuel:160px 160px 18px 18px}
+.theme-encens-fume{--forme-visuel:50% 50% 14px 14px / 30% 30% 14px 14px}
+.theme-sel-mediterranee{--forme-visuel:46% 54% 42% 58% / 40% 38% 62% 60%}
+.theme-figue-nue{--forme-visuel:22px}
+.theme-brume-iris{--forme-visuel:180px}
+.theme-neroli-solaire{--forme-visuel:200px 200px 30px 30px}

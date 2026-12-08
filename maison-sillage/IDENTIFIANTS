@@ -1,0 +1,16 @@
+Comptes de démonstration du site Maison Sillage (créés par sql/maison-sillage.sql)
+
+Administrateur
+  login : admin
+  mot de passe : AdminSillage2026!
+
+Utilisateur normal (email validé, avec un historique de 2 commandes)
+  login : camille
+  mot de passe : ClientSillage2026!
+
+Utilisateur dont l'email n'est pas encore validé (la connexion est refusée)
+  login : nouveau
+  mot de passe : AttenteSillage2026!
+
+Ces mots de passe ne fonctionnent qu'avec le poivre fourni dans src/Configuration/ConfigurationSite.ini.
+Pour créer d'autres comptes, utilisez des adresses @yopmail.com (seul domaine autorisé par mail() sur webinfo).
